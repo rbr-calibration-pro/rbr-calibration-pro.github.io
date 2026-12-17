@@ -8,32 +8,33 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#e9eaec,#141517);--card:light-dark(#fff,#1e2023);--ink:light-dark(#111,#eceef0);--mut:light-dark(#4b5058,#a3a8b0);--line:light-dark(#cfd2d6,#30333a);--acc:#ff4f00;--band:light-dark(#111,#0b0c0d)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root,:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark;--bg:#0a0b0d;--card:#14161a;--ink:#eef0f3;--mut:#a3a9b2;--line:#262a31;--acc:#ff5a14;--band:#000;--gold:#e0b13a}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Geist,system-ui,sans-serif;overflow-x:clip}
+body{margin:0;-webkit-font-smoothing:antialiased;background:var(--bg);color:var(--ink);font:16px/1.55 Geist,system-ui,sans-serif;overflow-x:clip}
 html{scroll-padding-top:72px}
 a{color:inherit}
 .w{max-width:1240px;margin:0 auto;padding:0 20px}
-nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav{position:sticky;top:0;z-index:5;background:rgba(10,11,13,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 nav .w{display:flex;align-items:center;gap:20px;min-height:60px;flex-wrap:wrap}
-.logo{font-weight:700;font-size:18px;text-decoration:none;margin-inline-end:auto}
+.logo{font-weight:700;font-size:18px;text-decoration:none;margin-inline-end:auto;display:flex;align-items:center;gap:10px}.logo img{height:40px;width:auto}
 .logo b{color:var(--acc)}
 nav a.l{text-decoration:none;color:var(--mut);font-size:15px;padding:10px 0}
 nav a.l:hover{color:var(--ink)}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;border-radius:8px;background:var(--acc);color:#fff;font-weight:700;text-decoration:none;border:0;font:inherit;font-weight:700;cursor:pointer}
-.btn.o{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.btn.o{background:transparent;color:var(--ink);border:1.5px solid #5a606a}
 .btn:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
 @media(max-width:720px){nav a.l{display:none}}
-.hero{padding:56px 0 0}
+.hero{padding:56px 0 0;background:radial-gradient(ellipse at 75% 20%,rgba(255,90,20,.16),transparent 55%),radial-gradient(ellipse at 10% 90%,rgba(40,90,180,.18),transparent 50%)}
+.brand{width:min(300px,70%);height:auto;display:block;margin:0 0 22px}
+.eyebrow{color:var(--gold);font-weight:500;margin:0 0 10px}
 .hero .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:48px;align-items:center}
 h1{font-size:clamp(34px,5vw,52px);line-height:1.05;font-weight:500;margin:0 0 18px;letter-spacing:-.02em}
 .lead{font-size:18px;color:var(--mut);max-width:34em;margin:0 0 26px}
 .row{display:flex;gap:12px;flex-wrap:wrap}
-.shot{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;box-shadow:0 20px 50px -25px rgba(0,0,0,.4)}
+.shot{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;box-shadow:0 30px 80px -30px rgba(0,0,0,.9)}
 .shot img{display:block;width:100%;height:auto;border-radius:6px}
 .cap{font-size:13px;color:var(--mut);margin:8px 4px 0}
-.scale{margin-top:56px;background:var(--band);color:#eceef0}
+.scale{margin-top:56px;background:#000;color:#eceef0;border-block:1px solid var(--line)}
 .scale .w{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0}
 .scale div.k{padding:26px 18px;border-inline-start:1px solid #333}
 .scale div.k:first-child{border:0}
@@ -50,14 +51,14 @@ h2{font-size:clamp(28px,3.6vw,40px);line-height:1.08;font-weight:500;margin:0 0 
 .f i{display:block;width:28px;height:3px;background:var(--acc);margin-bottom:16px}
 @media(max-width:860px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.grid{grid-template-columns:minmax(0,1fr)}}
-.alt{background:var(--card);border-block:1px solid var(--line)}
+.alt{background:#111317;border-block:1px solid var(--line)}
 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:48px;align-items:center}
 @media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
 ul.ck{list-style:none;padding:0;margin:0}
 ul.ck li{padding:10px 0 10px 28px;border-bottom:1px solid var(--line);position:relative}
 ul.ck li::before{content:"";position:absolute;left:4px;top:19px;width:10px;height:10px;border-radius:50%;background:var(--acc)}
 .steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;counter-reset:s}
-.st{border-top:3px solid var(--ink);padding-top:14px}
+.st{border-top:3px solid var(--acc);padding-top:14px}
 .st h3{margin:0 0 4px;font-size:17px}
 .st p{margin:0;color:var(--mut);font-size:15px}
 @media(max-width:860px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -73,7 +74,7 @@ ul.ck li::before{content:"";position:absolute;left:4px;top:19px;width:10px;heigh
 .p ul{margin:0 0 20px;padding-inline-start:18px;color:var(--mut);font-size:15px}
 .p .btn{margin-top:auto}
 .note{font-size:14px;color:var(--mut);margin-top:16px}
-.cta{background:var(--band);color:#eceef0;padding:72px 0}
+.cta{background:linear-gradient(135deg,#1a0d05,#000 60%);color:#eceef0;padding:72px 0}
 .cta h2{color:#fff}
 .cta p{color:#b9bdc4}
 .mail{font-size:clamp(20px,3vw,28px);font-weight:500;color:var(--acc);overflow-wrap:anywhere}
@@ -81,7 +82,7 @@ ul.ck li::before{content:"";position:absolute;left:4px;top:19px;width:10px;heigh
 #msg{font-size:14px;color:#b9bdc4;min-height:1.5em;margin-top:10px}
 .tabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 24px}
 .tabs button{font:inherit;font-size:15px;min-height:44px;padding:0 16px;border-radius:22px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
-.tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.tabs button[aria-pressed=true]{background:var(--acc);color:#fff;border-color:var(--acc)}
 .gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:20px}
 .c{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px;cursor:zoom-in;text-align:start;font:inherit;color:inherit;display:flex;flex-direction:column;gap:8px}
 .c:hover{border-color:var(--acc)}
@@ -101,7 +102,7 @@ footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 </head>
 <body>
 <nav><div class="w">
-<a class="logo" href="#top">R.B.R <b>Calibration Pro</b></a>
+<a class="logo" href="#top"><img src="img/logo_s.png" alt="" width="120" height="85">R.B.R <b>Calibration Pro</b></a>
 <a class="l" href="#features">Features</a>
 <a class="l" href="#certificates">Certificates</a>
 <a class="l" href="#samples">Stickers</a>
@@ -111,6 +112,8 @@ footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
 <header class="hero" id="top"><div class="w">
 <div>
+<img class="brand" src="img/logo.png" alt="R.B.R Calibration Pro logo" width="520" height="370">
+<p class="eyebrow">Calibration management software</p>
 <h1>Calibration management software for labs and maintenance teams</h1>
 <p class="lead">Record every instrument, run calibrations, and issue professional certificates and QR stickers in English and Arabic, all from one Windows program that works offline on your own PC.</p>
 <div class="row">
@@ -119,8 +122,8 @@ footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 </div>
 </div>
 <div class="shot full">
-<button class="c" data-open="pt" style="border:0;padding:0;background:none"><img src="img/pt_1.jpg" alt="Full pressure transmitter calibration certificate with up and down readings, error curve and calibration summary" width="1000" height="1415"></button>
-<p class="cap">Full sample certificate, fictitious demo data. Tap to enlarge.</p>
+<button class="c" data-open="dwt" style="border:0;padding:0;background:none"><img src="img/dwt_1.jpg" alt="Full dead weight tester calibration certificate with increasing and decreasing pressure comparison and uncertainty budget" width="1100" height="1556"></button>
+<p class="cap">Dead weight tester certificate, page 1 of 2. Sample with fictitious customer data. Tap to see all pages.</p>
 </div>
 </div>
 <div class="scale"><div class="w">
@@ -139,7 +142,7 @@ footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
 <section class="alt" id="certificates"><div class="w">
 <h2>A dedicated certificate for every instrument type</h2>
-<p class="sub">Each instrument family gets its own layout, calculations and charts. These are full certificates exactly as the program prints them, made with fictitious demo data. Tap any certificate to open every page.</p>
+<p class="sub">Each instrument family gets its own layout, calculations and charts. These are full certificates exactly as the program prints them, with your own logo and letterhead. Here they carry the R.B.R logo and fictitious customers, marked as samples. Tap any certificate to open every page.</p>
 <div class="tabs" id="tabs" role="toolbar" aria-label="Filter certificates"></div>
 <div class="gal" id="gal"></div>
 </div></section>
@@ -157,7 +160,7 @@ footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 </div>
 <div class="shot">
 <img src="img/sticker.jpg" alt="Calibration stickers in English and Arabic with QR codes, instrument ID, range and calibration due date" width="1100" height="593">
-<p class="cap">Sample stickers made with fictitious demo data.</p>
+<p class="cap">Sample stickers, fictitious data.</p>
 </div>
 </div></section>
 
@@ -254,11 +257,12 @@ const F=[
 ];
 document.getElementById('fgrid').innerHTML=F.map(([h,p])=>`<div class="f"><i></i><h3>${h}</h3><p>${p}</p></div>`).join('');
 const C=[
-['dwt','Dead weight tester','Pressure',2,'Masses, effective area, air density, gravity, head correction, uncertainty budget'],
-['pt','Pressure transmitter','Transmitters',2,'4 to 20 mA, up and down readings, hysteresis, error curve'],
+['dwt','Dead weight tester','Pressure',2,'Increasing and decreasing pressure, masses, effective area, air density, gravity, head correction, uncertainty budget'],
+['pg','Bourdon pressure gauge','Pressure',1,'Increasing and decreasing readings against a dead weight tester, hysteresis, linearity'],
+['pg2','Pressure gauge, adjusted','Pressure',2,'As found failed, adjusted, as left passed, up and down readings'],
+['dpg','Digital pressure gauge','Pressure',1,'Increasing and decreasing readings, error and pass or fail per point'],
+['pt','Pressure transmitter','Transmitters',2,'4 to 20 mA, increasing and decreasing, hysteresis, error curve'],
 ['tt','Temperature transmitter','Transmitters',2,'Output signal, error and calibration curves'],
-['pg','Bourdon pressure gauge','Pressure',1,'Readings against a dead weight tester'],
-['dpg','Digital pressure gauge','Pressure',1,'Error, accuracy and pass or fail per point'],
 ['psv','Pressure safety valve','Valves',1,'Set pressure, reseat, blowdown, seat leakage, test curve'],
 ['sdv','Emergency shutdown valve','Valves',1,'Stroking time, function test, seat leakage'],
 ['cv','Control valve','Valves',1,'5 point calibration, hysteresis, valve position chart'],
@@ -272,11 +276,11 @@ const C=[
 const G=['All',...new Set(C.map(c=>c[2]))];
 const tb=document.getElementById('tabs'),gal=document.getElementById('gal');
 tb.innerHTML=G.map((g,i)=>`<button type="button" data-g="${g}" aria-pressed="${i==0}">${g}</button>`).join('');
-const draw=g=>{gal.innerHTML=C.filter(c=>g=='All'||c[2]==g).map(c=>`<button type="button" class="c" data-open="${c[0]}"><img src="img/${c[0]}_1.jpg" alt="Full ${c[1]} calibration certificate, page 1" loading="lazy" width="1000" height="1415"><b>${c[1]}</b><span>${c[4]}${c[3]>1?' · '+c[3]+' pages':''}</span></button>`).join('')};
+const draw=g=>{gal.innerHTML=C.filter(c=>g=='All'||c[2]==g).map(c=>`<button type="button" class="c" data-open="${c[0]}"><img src="img/${c[0]}_1.jpg" alt="Full ${c[1]} calibration certificate, page 1" loading="lazy" width="1100" height="1556"><b>${c[1]}</b><span>${c[4]}${c[3]>1?' · '+c[3]+' pages':''}</span></button>`).join('')};
 draw('All');
 tb.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;tb.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x==b));draw(b.dataset.g)});
 const lb=document.getElementById('lb'),lbg=document.getElementById('lbg'),lbt=document.getElementById('lbt');let cur=0;
-const show=i=>{cur=(i+C.length)%C.length;const c=C[cur];lbt.textContent=c[1];lbg.innerHTML=Array.from({length:c[3]},(_,k)=>`<img src="img/${c[0]}_${k+1}.jpg" alt="${c[1]} certificate, page ${k+1}" width="1000" height="1415">`).join('');lbg.scrollTop=0;lb.classList.add('on');document.getElementById('lbx').focus()};
+const show=i=>{cur=(i+C.length)%C.length;const c=C[cur];lbt.textContent=c[1];lbg.innerHTML=Array.from({length:c[3]},(_,k)=>`<img src="img/${c[0]}_${k+1}.jpg" alt="${c[1]} certificate, page ${k+1}" width="1100" height="1556">`).join('');lbg.scrollTop=0;lb.classList.add('on');document.getElementById('lbx').focus()};
 document.addEventListener('click',e=>{const b=e.target.closest('[data-open]');if(b)show(C.findIndex(c=>c[0]==b.dataset.open))});
 document.getElementById('lbx').onclick=()=>lb.classList.remove('on');
 document.getElementById('lbp').onclick=()=>show(cur-1);document.getElementById('lbn').onclick=()=>show(cur+1);
