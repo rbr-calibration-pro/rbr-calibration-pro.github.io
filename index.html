@@ -237,9 +237,9 @@ footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 </div>
 <div>
 <p style="margin:0 0 6px">Email us at</p>
-<p class="mail" style="margin:0 0 18px">rbr.calibration.pro@gmail.com</p>
+<p class="mail" style="margin:0 0 18px">info@rbrcalibrationpro.com</p>
 <div class="row">
-<a class="btn" href="mailto:rbr.calibration.pro@gmail.com?subject=Free%20trial%20request%20-%20R.B.R%20Calibration%20Pro">Write email</a>
+<a class="btn" href="mailto:info@rbrcalibrationpro.com?subject=Free%20trial%20request%20-%20R.B.R%20Calibration%20Pro">Write email</a>
 <button class="btn o" id="copy" type="button">Copy address</button>
 </div>
 <p id="msg" aria-live="polite"></p>
@@ -299,7 +299,7 @@ addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==
 const S=[["Install","Run the setup on your Windows PC."],["Import","Load your instruments from Excel or add them one by one."],["Calibrate","Enter readings; results and uncertainty are calculated."],["Issue","Print the certificate and sticker, and track the next due date."]];
 document.getElementById('steps').innerHTML=S.map(([h,p])=>`<div class="st"><h3>${h}</h3><p>${p}</p></div>`).join('');
 const m=document.getElementById('msg');
-document.getElementById('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText('rbr.calibration.pro@gmail.com');m.textContent='Address copied.'}catch(e){m.textContent='Copy not available here, please select the address above.'}});
+document.getElementById('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText('info@rbrcalibrationpro.com');m.textContent='Address copied.'}catch(e){m.textContent='Copy not available here, please select the address above.'}});
 }
 </script>
 </body>
