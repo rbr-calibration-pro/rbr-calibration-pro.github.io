@@ -433,13 +433,13 @@ footer .legal{padding-top:22px;font-size:13px;display:flex;justify-content:space
 <section id="pricing"><div class="w center">
  <span class="kick">Pricing</span><h2>Simple pricing, per PC</h2>
  <p class="lead">Prices before tax. Try everything free for 30 days first.</p>
- <div class="cur"><button class="on" data-c="EGP">EGP</button><button data-c="AED">AED</button></div>
+ <div class="cur"><button class="on" data-c="EGP">EGP</button><button data-c="AED">AED</button><button data-c="USD">USD</button></div>
  <div class="price" style="text-align:left">
   <div class="plan"><h3>Free trial</h3><div class="amt">0 <small>for 30 days</small></div><div class="alt2">Full program, try it on your own data</div>
    <ul><li>All instrument families</li><li>All certificate designs</li><li>Trial certificates carry a trial mark</li></ul><a class="btn o" href="#download">Download trial</a></div>
-  <div class="plan hot"><h3>Annual licence</h3><div class="amt"><span data-p="7500|1500">7,500</span> <small class="cc">EGP</small></div><div class="alt2">per PC, per year</div>
+  <div class="plan hot"><h3>Annual licence</h3><div class="amt"><span data-p="7500|1500|400">7,500</span> <small class="cc">EGP</small></div><div class="alt2">per PC, per year</div>
    <ul><li>Everything in the program</li><li>Updates and support during the year</li><li>Renew yearly</li></ul><a class="btn p" href="mailto:info@rbrcalibrationpro.com?subject=Annual%20licence">Get annual licence</a></div>
-  <div class="plan"><h3>Perpetual licence</h3><div class="amt"><span data-p="22500|4500">22,500</span> <small class="cc">EGP</small></div><div class="alt2">per PC, one-time payment</div>
+  <div class="plan"><h3>Perpetual licence</h3><div class="amt"><span data-p="22500|4500|1200">22,500</span> <small class="cc">EGP</small></div><div class="alt2">per PC, one-time payment</div>
    <ul><li>Yours to keep</li><li>One year of support included</li><li>Best value for the long run</li></ul><a class="btn o" href="mailto:info@rbrcalibrationpro.com?subject=Perpetual%20licence">Get perpetual licence</a></div>
  </div>
 </div></section>
@@ -452,7 +452,7 @@ footer .legal{padding-top:22px;font-size:13px;display:flex;justify-content:space
  <div class="calc">
   <div class="in">
    <label>Licence type</label><div class="seg" id="ct"><button class="on" data-t="a">Annual</button><button data-t="p">Perpetual</button></div>
-   <label>Currency</label><div class="seg" id="cc"><button class="on" data-c="EGP">EGP</button><button data-c="AED">AED</button></div>
+   <label>Currency</label><div class="seg" id="cc"><button class="on" data-c="EGP">EGP</button><button data-c="AED">AED</button><button data-c="USD">USD</button></div>
    <label>Number of PCs</label><div class="qty"><button id="qm" aria-label="Fewer">−</button><output id="qn">3</output><button id="qp" aria-label="More">+</button></div>
   </div>
   <div class="out">
@@ -558,10 +558,10 @@ lb.addEventListener('click',function(e){if(e.target===lb||e.target.id=='lbb')clo
 document.addEventListener('keydown',function(e){if(!lb.classList.contains('on'))return;if(e.key=='Escape')close();if(e.key=='ArrowRight')step(1);if(e.key=='ArrowLeft')step(-1)});
 imgs=$$('img[data-zoom]');imgs.forEach(function(im,i){im.style.cursor='zoom-in';im.addEventListener('click',function(){mode='s';cur=i;render();lb.classList.add('on');document.body.style.overflow='hidden'})});
 // currency for pricing
-var P={EGP:{a:7500,p:22500},AED:{a:1500,p:4500}};
+var P={EGP:{a:7500,p:22500},AED:{a:1500,p:4500},USD:{a:400,p:1200}};
 function fmt(n){return n.toLocaleString('en-US')}
 $$('.cur button').forEach(function(b){b.addEventListener('click',function(){$$('.cur button').forEach(function(x){x.classList.toggle('on',x===b)});
- var k=b.dataset.c=='EGP'?0:1;$$('[data-p]').forEach(function(s){if(s.tagName=='SPAN')s.textContent=fmt(+s.dataset.p.split('|')[k])});$$('.cc').forEach(function(s){s.textContent=b.dataset.c})})});
+ var k={EGP:0,AED:1,USD:2}[b.dataset.c];$$('[data-p]').forEach(function(s){if(s.tagName=='SPAN')s.textContent=fmt(+s.dataset.p.split('|')[k])});$$('.cc').forEach(function(s){s.textContent=b.dataset.c})})});
 // calculator
 var ct='a',cc='EGP',n=3;
 function calc(){var base=P[cc][ct],extra=base/2,tot=base+(n-1)*extra;
