@@ -3,304 +3,579 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>R.B.R Calibration Pro</title>
-<meta name="claude:search" content="Product landing page for R.B.R Calibration Pro, Windows calibration management software for calibration laboratories and maintenance departments. Visitors read the features, browse a gallery of full sample certificates for each instrument type and stickers made with fictitious data, compare annual and perpetual prices, and request a free 30-day trial by email. Clean aluminium and orange product page in the style of a software website.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;700&display=swap" rel="stylesheet">
+<title>R.B.R Calibration Pro – Calibration Management Software for Windows</title>
+<meta name="description" content="Calibration management software for calibration laboratories and maintenance departments: instruments, readings, automatic uncertainty, certificates in seconds, QR stickers, valves, users and signatures. Free 30-day trial.">
+<link rel="icon" href="media/logo_s.png">
+<meta property="og:title" content="R.B.R Calibration Pro">
+<meta property="og:description" content="From instrument to signed certificate in minutes. Free 30-day trial for Windows.">
+<meta property="og:image" content="https://rbrcalibrationpro.com/media/screens/dashboard.jpg">
 <style>
-img{max-width:100%;height:auto}
-:root,:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark;--bg:#0a0b0d;--card:#14161a;--ink:#eef0f3;--mut:#a3a9b2;--line:#262a31;--acc:#ff5a14;--band:#000;--gold:#e0b13a}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;-webkit-font-smoothing:antialiased;background:var(--bg);color:var(--ink);font:16px/1.55 Geist,system-ui,sans-serif;overflow-x:clip}
-html{scroll-padding-top:72px}
+:root{--navy:#0A192F;--navy2:#10243E;--navy3:#183154;--or:#F97316;--or2:#EA580C;--ink:#0F172A;--mut:#5B6B82;--line:#E3E8EF;--bg:#F5F7FA;--ok:#16A34A}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.6;-webkit-font-smoothing:antialiased}
+img,video{max-width:100%;height:auto;display:block}
 a{color:inherit}
-.w{max-width:1240px;margin:0 auto;padding:0 20px}
-nav{position:sticky;top:0;z-index:5;background:rgba(10,11,13,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-nav .w{display:flex;align-items:center;gap:20px;min-height:60px;flex-wrap:wrap}
-.logo{font-weight:700;font-size:18px;text-decoration:none;margin-inline-end:auto;display:flex;align-items:center;gap:10px}.logo img{height:40px;width:auto}
-.logo b{color:var(--acc)}
-nav a.l{text-decoration:none;color:var(--mut);font-size:15px;padding:10px 0}
-nav a.l:hover{color:var(--ink)}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;border-radius:8px;background:var(--acc);color:#fff;font-weight:700;text-decoration:none;border:0;font:inherit;font-weight:700;cursor:pointer}
-.btn.o{background:transparent;color:var(--ink);border:1.5px solid #5a606a}
-.btn:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
-@media(max-width:720px){nav a.l{display:none}}
-.hero{padding:56px 0 0;background:radial-gradient(ellipse at 75% 20%,rgba(255,90,20,.16),transparent 55%),radial-gradient(ellipse at 10% 90%,rgba(40,90,180,.18),transparent 50%)}
-.brand{width:min(300px,70%);height:auto;display:block;margin:0 0 22px}
-.eyebrow{color:var(--gold);font-weight:500;margin:0 0 10px}
-.hero .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:48px;align-items:center}
-h1{font-size:clamp(34px,5vw,52px);line-height:1.05;font-weight:500;margin:0 0 18px;letter-spacing:-.02em}
-.lead{font-size:18px;color:var(--mut);max-width:34em;margin:0 0 26px}
-.row{display:flex;gap:12px;flex-wrap:wrap}
-.shot{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;box-shadow:0 30px 80px -30px rgba(0,0,0,.9)}
-.shot img{display:block;width:100%;height:auto;border-radius:6px}
-.cap{font-size:13px;color:var(--mut);margin:8px 4px 0}
-.scale{margin-top:56px;background:#000;color:#eceef0;border-block:1px solid var(--line)}
-.scale .w{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0}
-.scale div.k{padding:26px 18px;border-inline-start:1px solid #333}
-.scale div.k:first-child{border:0}
-.k b{display:block;font-size:30px;font-weight:500;color:var(--acc);line-height:1.1}
-.k span{font-size:14px;color:#b9bdc4}
-@media(max-width:860px){.hero .w{grid-template-columns:minmax(0,1fr)}.scale .w{grid-template-columns:repeat(2,minmax(0,1fr))}.scale div.k:nth-child(3){border:0}}
-section{padding:72px 0}
-h2{font-size:clamp(28px,3.6vw,40px);line-height:1.08;font-weight:500;margin:0 0 12px;letter-spacing:-.015em}
-.sub{color:var(--mut);max-width:44em;margin:0 0 36px}
-.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:12px;overflow:hidden}
-.f{background:var(--card);padding:24px}
-.f h3{margin:0 0 6px;font-size:18px;font-weight:700}
-.f p{margin:0;color:var(--mut);font-size:15px}
-.f i{display:block;width:28px;height:3px;background:var(--acc);margin-bottom:16px}
-@media(max-width:860px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:560px){.grid{grid-template-columns:minmax(0,1fr)}}
-.alt{background:#111317;border-block:1px solid var(--line)}
-.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:48px;align-items:center}
-@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
-ul.ck{list-style:none;padding:0;margin:0}
-ul.ck li{padding:10px 0 10px 28px;border-bottom:1px solid var(--line);position:relative}
-ul.ck li::before{content:"";position:absolute;left:4px;top:19px;width:10px;height:10px;border-radius:50%;background:var(--acc)}
-.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;counter-reset:s}
-.st{border-top:3px solid var(--acc);padding-top:14px}
-.st h3{margin:0 0 4px;font-size:17px}
-.st p{margin:0;color:var(--mut);font-size:15px}
-@media(max-width:860px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.prices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-@media(max-width:860px){.prices{grid-template-columns:minmax(0,1fr)}}
-.p{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:26px;display:flex;flex-direction:column}
-.p.hi{border:2px solid var(--acc)}
-.p h3{margin:0 0 4px;font-size:20px}
-.p .t{color:var(--mut);font-size:14px;margin:0 0 18px}
-.amt{font-size:34px;font-weight:500;line-height:1.1}
-.amt small{font-size:15px;color:var(--mut);font-weight:400}
-.amt2{font-size:20px;margin:6px 0 18px}
-.p ul{margin:0 0 20px;padding-inline-start:18px;color:var(--mut);font-size:15px}
-.p .btn{margin-top:auto}
-.note{font-size:14px;color:var(--mut);margin-top:16px}
-.cta{background:linear-gradient(135deg,#1a0d05,#000 60%);color:#eceef0;padding:72px 0}
-.cta h2{color:#fff}
-.cta p{color:#b9bdc4}
-.mail{font-size:clamp(20px,3vw,28px);font-weight:500;color:var(--acc);overflow-wrap:anywhere}
-.cta .btn.o{color:#fff;border-color:#fff}
-#msg{font-size:14px;color:#b9bdc4;min-height:1.5em;margin-top:10px}
-.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 24px}
-.tabs button{font:inherit;font-size:15px;min-height:44px;padding:0 16px;border-radius:22px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
-.tabs button[aria-pressed=true]{background:var(--acc);color:#fff;border-color:var(--acc)}
-.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:20px}
-.c{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px;cursor:zoom-in;text-align:start;font:inherit;color:inherit;display:flex;flex-direction:column;gap:8px}
-.c:hover{border-color:var(--acc)}
-.c img{width:100%;height:auto;aspect-ratio:1/1.414;object-fit:contain;background:#fff;border-radius:4px;display:block}
-.c b{font-size:15px}.c span{font-size:13px;color:var(--mut)}
-#lb{position:fixed;inset:0;z-index:20;background:rgba(10,10,12,.92);display:none;flex-direction:column}
+.w{max-width:1200px;margin:0 auto;padding:0 24px}
+h1,h2,h3{line-height:1.2;margin:0 0 .5em;letter-spacing:-.01em}
+h2{font-size:clamp(28px,3.4vw,40px)}h3{font-size:20px}
+p{margin:0 0 1em}
+.kick{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--or);margin-bottom:12px}
+.lead{font-size:18px;color:var(--mut);max-width:760px}
+section{padding:96px 0}
+.alt{background:var(--bg)}
+.dark{background:var(--navy);color:#E6EDF7}.dark .lead,.dark p{color:#A9B8CE}
+.center{text-align:center}.center .lead{margin-left:auto;margin-right:auto}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border-radius:10px;font-weight:700;text-decoration:none;font-size:16px;transition:.2s;border:2px solid transparent;cursor:pointer}
+.btn.p{background:var(--or);color:#fff;box-shadow:0 10px 24px -8px rgba(249,115,22,.6)}.btn.p:hover{background:var(--or2);transform:translateY(-1px)}
+.btn.g{border-color:rgba(255,255,255,.35);color:#fff}.btn.g:hover{border-color:#fff}
+.btn.o{border-color:var(--navy);color:var(--navy)}.btn.o:hover{background:var(--navy);color:#fff}
+/* nav */
+header{position:sticky;top:0;z-index:50;background:rgba(10,25,47,.96);backdrop-filter:blur(8px);border-bottom:1px solid rgba(255,255,255,.06)}
+header .w{display:flex;align-items:center;justify-content:space-between;height:70px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff;font-weight:800;font-size:18px}
+.brand img{width:42px;height:42px;object-fit:contain}.brand small{display:block;font-size:11px;font-weight:600;color:#93A4BD;letter-spacing:.08em}
+nav{display:flex;gap:26px;align-items:center}
+nav a{color:#C9D5E6;text-decoration:none;font-size:15px;font-weight:600}nav a:hover{color:#fff}
+nav .btn{padding:10px 18px;font-size:14px}
+#mt{display:none;background:none;border:0;color:#fff;font-size:28px;cursor:pointer}
+/* hero */
+.hero{background:radial-gradient(1200px 600px at 85% 10%,#1C3B66 0,rgba(28,59,102,0) 60%),linear-gradient(180deg,var(--navy),var(--navy2));color:#fff;padding:72px 0 120px;overflow:hidden}
+.hero .w{display:grid;grid-template-columns:1fr 1.45fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(34px,4vw,52px);font-weight:800}
+.hero h1 em{font-style:normal;color:var(--or)}
+.hero p.lead{color:#B6C4D8;font-size:19px}
+.hero .cta{display:flex;gap:14px;flex-wrap:wrap;margin:28px 0 18px}
+.hero .note{font-size:14px;color:#8FA2BD}
+.pill{display:inline-flex;gap:8px;align-items:center;background:rgba(249,115,22,.12);color:#FDBA74;border:1px solid rgba(249,115,22,.3);padding:6px 14px;border-radius:99px;font-size:13px;font-weight:700;margin-bottom:22px}
+/* monitor */
+.mon{position:relative}
+.mon .scr{background:#0B1220;border-radius:14px;padding:10px;box-shadow:0 40px 80px -20px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.08)}
+.mon .scr .bar{display:flex;gap:6px;padding:2px 4px 8px}.mon .scr .bar i{width:10px;height:10px;border-radius:50%;background:#334155}
+.mon .scr img,.mon .scr video{border-radius:6px;width:100%}
+.mon .neck{width:18%;height:36px;margin:0 auto;background:linear-gradient(#1E293B,#0F172A)}
+.mon .foot{width:36%;height:10px;margin:0 auto;border-radius:6px 6px 2px 2px;background:#1E293B}
+.win{background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 30px 60px -24px rgba(15,23,42,.35),0 0 0 1px var(--line)}
+.win .bar{display:flex;align-items:center;gap:6px;padding:9px 12px;background:#EEF2F7;border-bottom:1px solid var(--line);font-size:12px;color:var(--mut);font-weight:600}
+.win .bar i{width:10px;height:10px;border-radius:50%;background:#CBD5E1}.win .bar span{margin-left:8px}
+.win img,.win video{width:100%;cursor:zoom-in}
+.dark .win{box-shadow:0 30px 60px -24px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.08)}
+/* trust strip */
+.trust{margin-top:-56px;position:relative;z-index:2}
+.trust .box{background:#fff;border-radius:16px;box-shadow:0 20px 50px -20px rgba(15,23,42,.25);display:grid;grid-template-columns:repeat(5,1fr)}
+.trust .it{padding:24px 20px;border-right:1px solid var(--line);display:flex;gap:14px;align-items:flex-start}
+.trust .it:last-child{border-right:0}
+.trust b{display:block;font-size:15px}.trust span{font-size:13px;color:var(--mut);line-height:1.45;display:block}
+.ic{flex:none;width:42px;height:42px;border-radius:10px;background:#FFF1E6;color:var(--or);display:grid;place-items:center}
+.ic svg{width:22px;height:22px}
+/* steps */
+.tabs{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:36px 0 28px}
+.tab{background:#fff;border:1px solid var(--line);padding:12px 18px;border-radius:12px;font-weight:700;font-size:15px;cursor:pointer;color:var(--mut);display:flex;gap:10px;align-items:center}
+.tab b{width:26px;height:26px;border-radius:50%;background:#E2E8F0;color:var(--navy);display:grid;place-items:center;font-size:13px}
+.tab.on{background:var(--navy);color:#fff;border-color:var(--navy)}.tab.on b{background:var(--or);color:#fff}
+.stage{display:grid;grid-template-columns:1.7fr 1fr;gap:40px;align-items:center}
+.stage .txt h3{font-size:26px}.stage .txt ul{padding-left:20px;color:var(--mut)}.stage .txt li{margin:6px 0}
+.panel{display:none}.panel.on{display:grid}
+/* cards */
+.grid{display:grid;gap:24px}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}.g2{grid-template-columns:1fr 1fr}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:28px;transition:.25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 20px 40px -24px rgba(15,23,42,.3);border-color:#FBD3B0}
+.card h3{margin-top:16px}.card p{color:var(--mut);font-size:15px;margin:0}
+.card ul{margin:12px 0 0;padding-left:18px;color:var(--mut);font-size:14px}
+.fam .card{padding:0;overflow:hidden}.fam .card .pic{aspect-ratio:16/9;overflow:hidden;background:var(--navy)}
+.fam .card .pic img{width:100%;height:100%;object-fit:cover;object-position:top left;transition:.4s}
+.fam .card:hover .pic img{transform:scale(1.04)}
+.fam .card .bd{padding:22px 24px 26px}
+.tag{display:inline-block;font-size:12px;font-weight:700;color:var(--or2);background:#FFF1E6;padding:3px 10px;border-radius:99px;margin:6px 6px 0 0}
+/* split feature */
+.split{display:grid;grid-template-columns:1fr 1.25fr;gap:64px;align-items:center}
+.split.rev{grid-template-columns:1.25fr 1fr}.split.rev .media{order:-1}
+.checks{list-style:none;padding:0;margin:20px 0 0}
+.checks li{position:relative;padding-left:32px;margin:12px 0}
+.checks li:before{content:"";position:absolute;left:0;top:3px;width:20px;height:20px;border-radius:50%;background:var(--or) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10.5l3 3 7-7' stroke='white' stroke-width='2.2' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat}
+.stack{position:relative}
+.stack .sub{position:absolute;right:-18px;bottom:-34px;width:52%;box-shadow:0 30px 60px -20px rgba(15,23,42,.5)}
+.flow{display:flex;gap:0;margin:28px 0 8px;flex-wrap:wrap}
+.flow div{flex:1;min-width:120px;text-align:center;padding:14px 8px;background:#fff;border:1px solid var(--line);position:relative;font-weight:700;font-size:14px}
+.dark .flow div{background:var(--navy3);border-color:#29466F;color:#fff}
+.flow div small{display:block;font-weight:500;color:var(--mut);font-size:12px}.dark .flow div small{color:#9FB1CA}
+.flow div:first-child{border-radius:10px 0 0 10px}.flow div:last-child{border-radius:0 10px 10px 0;background:var(--or);border-color:var(--or);color:#fff}
+.flow div:last-child small{color:#FFE4CC}
+.fig{margin-top:18px}.fig img{border-radius:10px;border:1px solid var(--line);background:#fff}
+.cap{font-size:13px;color:var(--mut);margin-top:10px}.dark .cap{color:#8FA2BD}
+/* valves */
+.vgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin:36px 0 40px}
+.v{background:var(--navy3);border:1px solid #29466F;border-radius:14px;padding:20px;cursor:pointer;transition:.2s}
+.v b{display:block;color:#fff;font-size:17px}.v span{font-size:13px;color:#9FB1CA}
+.v.on,.v:hover{border-color:var(--or);background:#1F3A61}.v.on b{color:var(--or)}
+.vshow{display:grid;grid-template-columns:1.6fr 1fr;gap:40px;align-items:center}
+/* gallery */
+.filters{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:28px 0 32px}
+.filters button{border:1px solid var(--line);background:#fff;border-radius:99px;padding:8px 18px;font:inherit;font-weight:600;font-size:14px;cursor:pointer;color:var(--mut)}
+.filters button.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:22px}
+.cert{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;cursor:zoom-in;transition:.25s;text-align:left;padding:0;font:inherit}
+.cert:hover{transform:translateY(-4px);box-shadow:0 20px 40px -24px rgba(15,23,42,.35)}
+.cert img{aspect-ratio:210/297;object-fit:cover;object-position:top;width:100%;border-bottom:1px solid var(--line)}
+.cert div{padding:12px 14px}.cert b{display:block;font-size:14px}.cert span{font-size:12px;color:var(--mut)}
+/* compare */
+table.cmp{width:100%;border-collapse:separate;border-spacing:0;background:#fff;border-radius:16px;overflow:hidden;border:1px solid var(--line);margin-top:36px}
+.cmp th,.cmp td{padding:15px 20px;text-align:left;border-bottom:1px solid var(--line);font-size:15px}
+.cmp thead th{background:var(--navy);color:#fff;font-size:16px}.cmp thead th:last-child{background:var(--or)}
+.cmp td:nth-child(2){color:var(--mut)}.cmp td:last-child{font-weight:600}
+.cmp tr:last-child td{border-bottom:0}
+.y{color:var(--ok)}.n{color:#DC2626}
+/* pricing */
+.price{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:40px;align-items:stretch}
+.plan{background:#fff;border:1px solid var(--line);border-radius:18px;padding:32px;display:flex;flex-direction:column}
+.plan.hot{border:2px solid var(--or);box-shadow:0 30px 60px -30px rgba(249,115,22,.5);position:relative}
+.plan.hot:before{content:"Recommended";position:absolute;top:-13px;left:32px;background:var(--or);color:#fff;font-size:12px;font-weight:700;padding:4px 12px;border-radius:99px}
+.plan h3{font-size:18px;color:var(--mut);font-weight:700}
+.amt{font-size:40px;font-weight:800;color:var(--navy);line-height:1.1}.amt small{font-size:16px;color:var(--mut);font-weight:600}
+.alt2{font-size:15px;color:var(--mut);margin:4px 0 18px}
+.plan ul{list-style:none;padding:0;margin:0 0 24px;flex:1}.plan li{padding:8px 0;border-bottom:1px dashed var(--line);font-size:15px}
+.plan .btn{justify-content:center}
+.cur{display:inline-flex;background:#E2E8F0;border-radius:99px;padding:4px;margin-top:20px}
+.cur button{border:0;background:none;padding:8px 20px;border-radius:99px;font:inherit;font-weight:700;cursor:pointer;color:var(--mut)}
+.cur button.on{background:#fff;color:var(--navy);box-shadow:0 2px 6px rgba(0,0,0,.1)}
+/* calculator */
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:0;background:var(--navy2);border-radius:20px;overflow:hidden;margin-top:40px;border:1px solid #29466F}
+.calc .in{padding:36px}.calc .out{padding:36px;background:var(--navy3);display:flex;flex-direction:column;justify-content:center}
+.calc label{display:block;font-weight:700;margin:0 0 10px;color:#fff}
+.seg{display:flex;gap:8px;margin-bottom:26px;flex-wrap:wrap}
+.seg button{flex:1;padding:12px;border-radius:10px;border:1px solid #29466F;background:transparent;color:#C9D5E6;font:inherit;font-weight:700;cursor:pointer}
+.seg button.on{background:var(--or);border-color:var(--or);color:#fff}
+.qty{display:flex;align-items:center;gap:14px;margin-bottom:10px}
+.qty button{width:46px;height:46px;border-radius:10px;border:1px solid #29466F;background:transparent;color:#fff;font-size:22px;cursor:pointer}
+.qty output{font-size:34px;font-weight:800;color:#fff;min-width:60px;text-align:center}
+.calc .row{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid #2C4A74;color:#C9D5E6;font-size:15px}
+.calc .tot{font-size:44px;font-weight:800;color:var(--or);margin-top:18px;line-height:1.1}
+.calc .tot small{display:block;font-size:14px;color:#9FB1CA;font-weight:600}
+/* faq */
+.faq{max-width:860px;margin:40px auto 0}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:12px;padding:0 22px}
+summary{cursor:pointer;font-weight:700;padding:18px 0;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}summary:after{content:"+";font-size:22px;color:var(--or);line-height:1}
+details[open] summary:after{content:"–"}details p{color:var(--mut);margin:0 0 18px}
+/* download */
+.dl{background:linear-gradient(135deg,var(--navy),#1A3A66);border-radius:24px;padding:56px;color:#fff;display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:center}
+.dl p{color:#B6C4D8}
+.smart{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:22px;font-size:14px;color:#C9D5E6}
+.smart ol{margin:8px 0 0;padding-left:20px}.smart b{color:#fff}
+/* form */
+.form{max-width:760px;margin:36px auto 0;background:#fff;border:1px solid var(--line);border-radius:18px;padding:32px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.form label{font-weight:700;font-size:14px;display:block;margin-bottom:6px}
+.form input,.form select,.form textarea{width:100%;padding:12px 14px;border:1px solid #CBD5E1;border-radius:10px;font:inherit;font-size:15px}
+.form textarea{min-height:130px;resize:vertical}.form .full{grid-column:1/-1}
+.form input:focus,.form select:focus,.form textarea:focus{outline:2px solid #FDBA74;border-color:var(--or)}
+footer{background:var(--navy);color:#93A4BD;padding:56px 0 32px;font-size:14px}
+footer .w>div:first-child{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:32px;padding-bottom:32px;border-bottom:1px solid #1E3556}
+footer h4{color:#fff;margin:0 0 12px;font-size:15px}footer a{display:block;text-decoration:none;margin:6px 0}footer a:hover{color:#fff}
+footer .legal{padding-top:22px;font-size:13px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+/* lightbox */
+#lb{position:fixed;inset:0;background:rgba(4,10,22,.94);z-index:100;display:none;flex-direction:column}
 #lb.on{display:flex}
-#lb .bar{display:flex;align-items:center;gap:10px;padding:10px 16px;color:#fff}
-#lb .bar b{margin-inline-end:auto;font-weight:500}
-#lb .bar button{font:inherit;min-width:44px;min-height:44px;border-radius:8px;border:1px solid #555;background:#222;color:#fff;cursor:pointer;padding:0 12px}
-#lb .pg{flex:1;overflow:auto;display:flex;flex-direction:column;align-items:center;gap:16px;padding:8px 16px 24px}
-#lb .pg img{width:min(900px,100%);height:auto;background:#fff;border-radius:4px}
-.shot.full img{max-height:none}
-footer{padding:28px 0;font-size:14px;color:var(--mut)}
-footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+#lb .top{display:flex;justify-content:space-between;align-items:center;padding:12px 20px;color:#fff;gap:12px}
+#lb .top b{font-size:15px}#lb .top span{color:#93A4BD;font-size:13px;margin-left:10px}
+#lb .x{background:none;border:0;color:#fff;font-size:32px;cursor:pointer;line-height:1}
+#lb .body{flex:1;overflow:auto;display:flex;justify-content:center;align-items:flex-start;padding:0 20px 20px}
+#lb .body img{max-width:min(1200px,100%);width:auto;background:#fff;border-radius:4px}
+#lb .body img.fit{max-height:calc(100vh - 80px);cursor:zoom-in}
+#lb .nav{position:fixed;top:50%;transform:translateY(-50%);background:rgba(255,255,255,.1);border:0;color:#fff;width:52px;height:52px;border-radius:50%;font-size:26px;cursor:pointer}
+#lb .prev{left:16px}#lb .next{right:16px}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}.reveal.in{opacity:1;transform:none}
+@media(max-width:1000px){
+ nav{display:none;position:absolute;top:70px;left:0;right:0;background:var(--navy);flex-direction:column;padding:20px;gap:14px}nav.open{display:flex}#mt{display:block}
+ .hero .w,.split,.split.rev,.stage,.vshow,.dl,.calc{grid-template-columns:1fr}.split.rev .media{order:0}
+ .trust .box{grid-template-columns:1fr 1fr}.trust .it{border-right:0;border-bottom:1px solid var(--line)}
+ .g3,.g4,.price{grid-template-columns:1fr 1fr}.vgrid{grid-template-columns:repeat(3,1fr)}
+ .stack .sub{position:static;width:100%;margin-top:16px}
+ section{padding:72px 0}
+}
+@media(max-width:640px){.g3,.g4,.g2,.price,.trust .box,.form{grid-template-columns:1fr}.vgrid{grid-template-columns:1fr 1fr}.dl{padding:32px}.cmp th,.cmp td{padding:12px;font-size:14px}}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<nav><div class="w">
-<a class="logo" href="#top"><img src="img/logo_s.png" alt="" width="120" height="85">R.B.R <b>Calibration Pro</b></a>
-<a class="l" href="#video">Video</a>
-<a class="l" href="#features">Features</a>
-<a class="l" href="#certificates">Certificates</a>
-<a class="l" href="#samples">Stickers</a>
-<a class="l" href="#pricing">Pricing</a>
-<a class="btn" href="#trial">Free trial</a>
-</div></nav>
+<header><div class="w">
+ <a class="brand" href="#top"><img src="media/logo_s.png" alt="R.B.R logo"><span>R.B.R Calibration Pro<small>CALIBRATION MANAGEMENT SOFTWARE</small></span></a>
+ <button id="mt" aria-label="Menu">☰</button>
+ <nav id="nav">
+  <a href="#how">How it works</a><a href="#demo">Demo</a><a href="#features">Features</a><a href="#valves">Valves</a><a href="#certificates">Certificates</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a>
+  <a class="btn p" href="#download">Free trial</a>
+ </nav>
+</div></header>
 
-<header class="hero" id="top"><div class="w">
-<div>
-<img class="brand" src="img/logo.png" alt="R.B.R Calibration Pro logo" width="520" height="370">
-<p class="eyebrow">Calibration management software</p>
-<h1>Calibration management software for labs and maintenance teams</h1>
-<p class="lead">Record every instrument, run calibrations, and issue professional certificates and QR stickers in English and Arabic, all from one Windows program that works offline on your own PC.</p>
-<div class="row">
-<a class="btn" href="#trial">Download free 30-day trial</a>
-<a class="btn o" href="#certificates">See all certificates</a>
-</div>
-</div>
-<div class="shot full">
-<button class="c" data-open="dwt" style="border:0;padding:0;background:none"><img src="img/dwt_1.jpg" alt="Full dead weight tester calibration certificate with increasing and decreasing pressure comparison and uncertainty budget" width="1100" height="1556"></button>
-<p class="cap">Dead weight tester certificate, page 1 of 2. Sample with fictitious customer data. Tap to see all pages.</p>
-</div>
-</div>
-<div class="scale"><div class="w">
-<div class="k"><b>EN + AR</b><span>Certificates, stickers and screens in both languages</span></div>
-<div class="k"><b>Offline</b><span>Your data stays on your own computer</span></div>
-<div class="k"><b>30 days</b><span>Free full trial, no payment needed</span></div>
-<div class="k"><b>1 PC or more</b><span>Single PC or network version for teams</span></div>
-</div></div>
-</header>
+<section class="hero" id="top"><div class="w" style="max-width:1360px">
+ <div>
+  <div class="pill">● Windows software · Free 30-day trial</div>
+  <h1>From instrument to signed certificate <em>in minutes</em>, not hours.</h1>
+  <p class="lead">R.B.R Calibration Pro runs your whole calibration workflow on one Windows PC or a small network: customers, instruments, readings, automatic uncertainty, approvals, certificates, QR stickers and due-date reminders.</p>
+  <div class="cta"><a class="btn p" href="#download">⬇ Download free trial</a><a class="btn g" href="#how">▶ See how it works</a></div>
+  <div class="note">Built for calibration laboratories and plant maintenance departments.</div>
+ </div>
+ <div class="mon reveal">
+  <div class="scr"><div class="bar"><i></i><i></i><i></i></div><img src="media/screens/dashboard.jpg" width="2400" height="1350" alt="R.B.R Calibration Pro dashboard" data-zoom></div>
+  <div class="neck"></div><div class="foot"></div>
+ </div>
+</div></section>
 
-<section id="video"><div class="w">
-<h2>See it in action</h2>
-<p class="sub">A 4 minute tour of the program: instruments, calibration runs, certificates, stickers and reports.</p>
-<div class="shot"><video controls preload="metadata" playsinline poster="video/poster.jpg" style="display:block;width:100%;height:auto;border-radius:6px;background:#000" width="1280" height="720"><source src="video/demo.mp4" type="video/mp4"></video>
-<p class="cap">Demo video with fictitious data.</p></div>
+<div class="trust"><div class="w"><div class="box">
+ <div class="it"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><div><b>Certificate in seconds</b><span>Generated from the readings you enter, no copying</span></div></div>
+ <div class="it"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h2M14 12h2M8 16h2M14 16h2"/></svg></div><div><b>Automatic uncertainty</b><span>Budget built from your reference data</span></div></div>
+ <div class="it"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><path d="M14 14h3v3M21 14v7h-4M14 21v-2"/></svg></div><div><b>QR stickers</b><span>Checked offline inside the program</span></div></div>
+ <div class="it"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div><div><b>Password signatures</b><span>Only named signatories can release</span></div></div>
+ <div class="it"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h18v10H3z"/><path d="M8 21h8M12 17v4"/></svg></div><div><b>Works offline</b><span>Your data stays on your own PC</span></div></div>
+</div></div></div>
+
+<section id="how"><div class="w center">
+ <span class="kick">How it works</span>
+ <h2>Four steps. One program. No spreadsheets.</h2>
+ <p class="lead">Every clip below is the real program recorded with fictitious demo data.</p>
+ <div class="tabs" role="tablist">
+  <button class="tab on" data-p="0"><b>1</b>Add the instrument</button>
+  <button class="tab" data-p="1"><b>2</b>Enter the readings</button>
+  <button class="tab" data-p="2"><b>3</b>Certificate in seconds</button>
+  <button class="tab" data-p="3"><b>4</b>Sticker &amp; QR</button>
+ </div>
+</div>
+<div class="w" style="text-align:left">
+ <div class="panel stage on"><div class="win"><div class="bar"><i></i><i></i><i></i><span>Step 1 · real program recording</span></div>
+<video muted loop playsinline preload="auto" poster="media/clips/step1_register_poster.jpg" data-auto width="1600" height="900"><source src="media/clips/step1_register.mp4" type="video/mp4"></video></div>
+<div class="txt"><span class="kick">Step 1</span><h3>Add the instrument once</h3><p class="lead" style="font-size:16px">Register the customer's instrument with its range, accuracy and serial number. Next time it comes in, everything is already there.</p><ul class="checks"><li>Customer, tag, model and serial number</li><li>Range, unit and acceptance limit</li><li>Full history kept for every instrument</li></ul></div></div>
+<div class="panel stage"><div class="win"><div class="bar"><i></i><i></i><i></i><span>Step 2 · real program recording</span></div>
+<video muted loop playsinline preload="none" poster="media/clips/step2_readings_poster.jpg" width="1600" height="900"><source src="media/clips/step2_readings.mp4" type="video/mp4"></video></div>
+<div class="txt"><span class="kick">Step 2</span><h3>Enter the readings, the program does the maths</h3><p class="lead" style="font-size:16px">Type the reference and indicated values for each point, increasing and decreasing. Errors, hysteresis and pass/fail appear as you type.</p><ul class="checks"><li>As found and as left readings</li><li>Error, % span, hysteresis and linearity calculated live</li><li>Clear PASS / FAIL against your limits</li></ul></div></div>
+<div class="panel stage"><div class="win"><div class="bar"><i></i><i></i><i></i><span>Step 3 · real program recording</span></div>
+<video muted loop playsinline preload="none" poster="media/clips/step3_certificate_poster.jpg" width="1600" height="900"><source src="media/clips/step3_certificate.mp4" type="video/mp4"></video></div>
+<div class="txt"><span class="kick">Step 3</span><h3>A finished certificate in seconds</h3><p class="lead" style="font-size:16px">One click turns the approved run into a complete, professional PDF certificate with your logo, readings, uncertainty and signatures.</p><ul class="checks"><li>Eight certificate designs to choose from</li><li>Readings, uncertainty and decision rule included</li><li>PDF ready to email or print</li></ul></div></div>
+<div class="panel stage"><div class="win"><div class="bar"><i></i><i></i><i></i><span>Step 4 · real program recording</span></div>
+<video muted loop playsinline preload="none" poster="media/clips/step4_sticker_qr_poster.jpg" width="1600" height="900"><source src="media/clips/step4_sticker_qr.mp4" type="video/mp4"></video></div>
+<div class="txt"><span class="kick">Step 4</span><h3>Sticker and QR code for the instrument</h3><p class="lead" style="font-size:16px">Print the calibration sticker with the due date and a QR code. Scanning the code in the program confirms the certificate is genuine.</p><ul class="checks"><li>A4 label sheets, many stickers at once</li><li>Calibration and due dates on each sticker</li><li>Offline QR check inside the program</li></ul></div></div>
+
 </div></section>
 
 <section class="alt" id="features"><div class="w">
-<h2>Everything a calibration lab handles, in one place</h2>
-<p class="sub">Built by a calibration engineer around real daily work in pressure, temperature, valves, electrical, dimensional and mass calibration.</p>
-<div class="grid" id="fgrid"></div>
+ <div class="center"><span class="kick">Instrument families</span><h2>One program for the whole instrument room</h2>
+ <p class="lead">Each family has its own test sheet with the right fields, limits and calculations, from a simple gauge to a dead weight tester or an actuated valve.</p></div>
+ <div class="grid g3 fam" style="margin-top:44px">
+  <div class="card"><div class="pic"><img src="media/screens/f_pressure.jpg" loading="lazy" alt="Pressure test screen" data-zoom></div><div class="bd"><h3 style="margin-top:0">Pressure</h3><p>Bourdon and digital gauges, pressure transmitters (4–20 mA) and pressure switches.</p><span class=tag>Gauges</span><span class=tag>Transmitters</span><span class=tag>Switches</span></div></div>
+<div class="card"><div class="pic"><img src="media/screens/f_tt.jpg" loading="lazy" alt="Temperature test screen" data-zoom></div><div class="bd"><h3 style="margin-top:0">Temperature</h3><p>Temperature transmitters, digital thermometers and indicators.</p><span class=tag>Transmitters</span><span class=tag>Thermometers</span></div></div>
+<div class="card"><div class="pic"><img src="media/screens/f_dwt.jpg" loading="lazy" alt="Dead weight testers test screen" data-zoom></div><div class="bd"><h3 style="margin-top:0">Dead weight testers</h3><p>Piston-cylinder units and weight sets, with local gravity, air density and temperature corrections.</p><span class=tag>Pressure balance</span><span class=tag>Mass check</span></div></div>
+<div class="card"><div class="pic"><img src="media/screens/f_psv.jpg" loading="lazy" alt="Valves test screen" data-zoom></div><div class="bd"><h3 style="margin-top:0">Valves</h3><p>Safety valves, control valves, shutdown valves and motor operated valves, pneumatic, hydraulic or electric.</p><span class=tag>PSV</span><span class=tag>CV</span><span class=tag>SDV / ESDV</span><span class=tag>MOV</span></div></div>
+<div class="card"><div class="pic"><img src="media/screens/f_dmm.jpg" loading="lazy" alt="Electrical test screen" data-zoom></div><div class="bd"><h3 style="margin-top:0">Electrical</h3><p>Digital multimeters, point by point on each range.</p><span class=tag>Multimeters</span></div></div>
+<div class="card"><div class="pic"><img src="media/screens/f_bal.jpg" loading="lazy" alt="Mass & dimensional test screen" data-zoom></div><div class="bd"><h3 style="margin-top:0">Mass & dimensional</h3><p>Electronic balances and dimensional tools such as calipers.</p><span class=tag>Balances</span><span class=tag>Calipers</span></div></div>
+
+ </div>
+</div></section>
+
+<section id="uncertainty"><div class="w split">
+ <div>
+  <span class="kick">Measurement uncertainty</span>
+  <h2>Uncertainty is calculated for you, from the calibration itself</h2>
+  <p class="lead">Turn on one option and the program builds the uncertainty budget from the values you already have: the reference standard's certificate, the resolution of the unit under test and the repeatability of your readings.</p>
+  <ul class="checks">
+   <li>Expanded uncertainty (U) with coverage factor k = 2 on every point</li>
+   <li>Reference uncertainty taken from the standard's own record, in units or % of reading</li>
+   <li>Dead weight testers: gravity, air buoyancy and temperature corrections included</li>
+   <li>Printed on the certificate in a clear budget table</li>
+  </ul>
+ </div>
+ <div class="media reveal">
+  <div class="win"><div class="bar"><i></i><i></i><i></i><span>Dead weight tester certificate · results</span></div><img src="media/screens/dwt_table.jpg" alt="Dead weight tester results with increasing and decreasing loads" data-zoom></div>
+  <div class="win" style="margin-top:18px"><div class="bar"><i></i><i></i><i></i><span>Uncertainty budget, printed automatically</span></div><img src="media/screens/unc_budget.jpg" alt="Uncertainty budget table on the certificate" data-zoom></div>
+ </div>
+</div></section>
+
+<section class="dark" id="valves"><div class="w">
+ <div class="center"><span class="kick">Valves</span><h2 style="color:#fff">Safety, control, shutdown and actuated valves</h2>
+ <p class="lead">Dedicated test sheets for every kind of valve your plant runs, pneumatic, hydraulic or electric. Pick one to see its real test screen.</p></div>
+ <div class="vgrid">
+  <div class="v on" data-v="0"><b>PSV</b><span>Pressure safety / relief valves</span></div>
+  <div class="v" data-v="1"><b>CV</b><span>Control valves, pneumatic</span></div>
+  <div class="v" data-v="2"><b>SDV</b><span>Shutdown valves, pneumatic</span></div>
+  <div class="v" data-v="3"><b>ESDV</b><span>Emergency shutdown, hydraulic</span></div>
+  <div class="v" data-v="4"><b>MOV</b><span>Motor operated, electric</span></div>
+ </div>
+ <div class="vshow">
+  <div class="win"><div class="bar"><i></i><i></i><i></i><span id="vt">Safety valve test</span></div><img id="vi" src="media/screens/psv.jpg" width="2400" height="1350" alt="Valve test screen" data-zoom></div>
+  <div><h3 id="vh" style="color:#fff;font-size:24px">Pressure safety valves</h3><ul class="checks" id="vl"></ul></div>
+ </div>
+</div></section>
+
+<section id="users"><div class="w split rev">
+ <div>
+  <span class="kick">Users &amp; permissions</span>
+  <h2>Every person sees and does only what their job needs</h2>
+  <p class="lead">Create a user for each technician, reviewer, approver and office clerk. Give ready roles or tick permissions one by one, per user.</p>
+  <ul class="checks">
+   <li>Ready roles: technician, reviewer, approver, certificate officer, administrator</li>
+   <li>Fine-grained permissions: who can add, edit, delete, approve or print</li>
+   <li>Strong password rules, account lock after failed logins, session control</li>
+   <li>Full audit trail: who changed what, and when</li>
+  </ul>
+ </div>
+ <div class="media stack reveal">
+  <div class="win"><div class="bar"><i></i><i></i><i></i><span>User management</span></div><img src="media/screens/users.jpg" alt="User management screen" data-zoom></div>
+  <div class="win sub"><div class="bar"><i></i><i></i><i></i><span>Permissions per user</span></div><img src="media/screens/permissions.jpg" alt="Permissions dialog" data-zoom></div>
+ </div>
+</div></section>
+
+<section class="alt" id="approval"><div class="w split">
+ <div>
+  <span class="kick">Approval &amp; signatures</span>
+  <h2>No certificate leaves without the right signature</h2>
+  <p class="lead">Signatories are named people in the program. Before a certificate can be released, each signatory confirms with their own password. Nobody else can print it on their behalf.</p>
+  <div class="flow"><div>Technician<small>enters readings</small></div><div>Reviewer<small>checks results</small></div><div>Approver<small>password sign</small></div><div>Certificate<small>released</small></div></div>
+  <ul class="checks">
+   <li>Signatory names and job titles printed on the certificate</li>
+   <li>Each step is stamped with name, date and time</li>
+   <li>Corrections after approval are tracked as revisions</li>
+  </ul>
+ </div>
+ <div class="media reveal">
+  <div class="win"><div class="bar"><i></i><i></i><i></i><span>Certificate signatories</span></div><img src="media/screens/signatories.jpg" alt="Signatories screen" data-zoom></div>
+  <div class="fig" style="max-width:460px;margin:18px auto 0"><img src="media/screens/sign.jpg" alt="Signatory password prompt"><div class="cap center">The signatory types their password before the certificate is issued.</div></div>
+ </div>
+</div></section>
+
+<section id="customers"><div class="w split rev">
+ <div>
+  <span class="kick">Customers &amp; work orders</span>
+  <h2>Customers, instruments and jobs, all connected</h2>
+  <p class="lead">Keep each customer's contacts, sites and instruments in one place. Open a work order when equipment arrives and follow it to delivery.</p>
+  <ul class="checks">
+   <li>Complete history for every instrument: runs, certificates, trend</li>
+   <li>Calibration interval advice from the trend of past results</li>
+   <li>Due and overdue lists, with optional email reminders to customers</li>
+   <li>Reports by customer, technician, status or date; export to PDF, Excel or CSV</li>
+  </ul>
+ </div>
+ <div class="media stack reveal">
+  <div class="win"><div class="bar"><i></i><i></i><i></i><span>Work orders</span></div><img src="media/screens/workorders.jpg" alt="Work orders" data-zoom></div>
+  <div class="win sub"><div class="bar"><i></i><i></i><i></i><span>Instrument trend</span></div><img src="media/screens/trend.jpg" alt="Instrument trend" data-zoom></div>
+ </div>
+</div></section>
+
+<section class="alt" id="excel"><div class="w">
+ <div class="split">
+  <div>
+   <span class="kick">Excel import</span>
+   <h2>Moving from Excel? Bring all your instruments in one go</h2>
+   <p class="lead">The program creates a ready Excel template for you in a second. Fill it, or paste your old list into it, and import. The program checks every row before adding anything.</p>
+   <ul class="checks">
+    <li>Template made by the program, with the right columns already in place</li>
+    <li>Hundreds of instruments added in one step</li>
+    <li>Rows are checked first; you see what will be added before you confirm</li>
+   </ul>
+  </div>
+  <div class="media reveal"><div class="win"><div class="bar"><i></i><i></i><i></i><span>Excel import, real recording</span></div>
+   <video muted loop playsinline preload="none" poster="media/clips/excel_import_poster.jpg" data-auto width="1600" height="900"><source src="media/clips/excel_import.mp4" type="video/mp4"></video></div></div>
+ </div>
+ <div class="fig reveal" style="margin-top:40px"><img src="media/screens/excel.jpg" alt="Excel template generated by the program" data-zoom><div class="cap">The import template generated by the program, filled with six demo instruments.</div></div>
 </div></section>
 
 <section id="certificates"><div class="w">
-<h2>A dedicated certificate for every instrument type</h2>
-<p class="sub">Each instrument family gets its own layout, calculations and charts. These are full certificates exactly as the program prints them, with your own logo and letterhead. Here they carry the R.B.R logo and fictitious customers, marked as samples. Tap any certificate to open every page.</p>
-<div class="tabs" id="tabs" role="toolbar" aria-label="Filter certificates"></div>
-<div class="gal" id="gal"></div>
+ <div class="center"><span class="kick">Certificate gallery</span><h2>Real certificates, straight from the program</h2>
+ <p class="lead">Full pages in high resolution. Eight certificate designs to choose from, readings in both increasing and decreasing directions, uncertainty and pass/fail decision. Click any certificate to read it.</p></div>
+ <div class="filters">
+  <button class="on" data-f="all">All</button><button data-f="pressure">Pressure</button><button data-f="temperature">Temperature</button><button data-f="dwt">Dead weight testers</button><button data-f="valves">Valves</button><button data-f="other">Electrical, mass &amp; dimensional</button>
+ </div>
+ <div class="gal" id="gal"></div>
+ <p class="cap center" style="margin-top:24px">All data is fictitious. Each sample carries the footer line “Sample certificate generated by R.B.R Calibration Pro”. Your certificates carry your laboratory's name, logo and accreditation details.</p>
 </div></section>
 
-<section class="alt" id="samples"><div class="w two">
-<div>
-<h2>Stickers that link back to the record</h2>
-<p class="sub">Print a calibration sticker for every instrument, with its QR code, ID, range and due date. Choose English or Arabic and the size that fits your printer.</p>
-<ul class="ck">
-<li>QR code verifies the certificate offline</li>
-<li>Due date shown large, so overdue items stand out</li>
-<li>Your lab name and logo on every label</li>
-<li>Certificates carry your letterhead, signatures and a verification code</li>
-</ul>
-</div>
-<div class="shot">
-<img src="img/sticker.jpg" alt="Calibration stickers in English and Arabic with QR codes, instrument ID, range and calibration due date" width="1100" height="593">
-<p class="cap">Sample stickers, fictitious data.</p>
-</div>
+<section class="alt" id="stickers"><div class="w split">
+ <div>
+  <span class="kick">Stickers &amp; QR</span>
+  <h2>Print calibration stickers for a full sheet in one click</h2>
+  <p class="lead">Each sticker shows the instrument, the calibration and due dates, and a QR code. Scan it with the program to confirm the certificate is genuine and has not been changed.</p>
+  <ul class="checks">
+   <li>Standard A4 label sheets</li>
+   <li>Choose the instruments you need, then print</li>
+   <li>QR check works offline, inside the program</li>
+  </ul>
+ </div>
+ <div class="media reveal">
+  <div class="fig"><img src="media/screens/stickers.jpg" alt="Sheet of calibration stickers with QR codes" data-zoom></div>
+  <div class="fig" style="max-width:520px;margin:18px auto 0"><img src="media/screens/verify.jpg" alt="QR verification result" data-zoom><div class="cap center">QR check: certificate confirmed genuine.</div></div>
+ </div>
 </div></section>
 
-<section><div class="w two">
-<div class="shot">
-<img src="img/run_ar.jpg" alt="Calibration run screen in Arabic showing reference standards and certificate options" width="1400" height="860" loading="lazy">
-<p class="cap">The program screen in Arabic, fictitious demo data.</p>
-</div>
-<div>
-<h2>Full Arabic and English interface</h2>
-<p class="sub">Switch the whole program between Arabic and English. Every certificate can be printed in either language from the same calibration.</p>
-<ul class="ck">
-<li>Step by step calibration run, from readings to final result</li>
-<li>Review and approval before a certificate is issued</li>
-<li>Reference standards checked for validity automatically</li>
-<li>Every change is recorded in an audit log</li>
-</ul>
-</div>
+<section id="more"><div class="w">
+ <div class="center"><span class="kick">And much more</span><h2>Everything a calibration team needs, built in</h2></div>
+ <div class="grid g4" style="margin-top:40px">
+  <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>Due-date reminders</h3><p>Due and overdue lists, and optional automatic email reminders to customers.</p></div>
+<div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h2M14 12h2M8 16h2M14 16h2"/></svg></div><h3>Trend & interval advice</h3><p>See how each instrument drifts over time and get interval guidance.</p></div>
+<div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><path d="M14 14h3v3M21 14v7h-4M14 21v-2"/></svg></div><h3>Reports & export</h3><p>Reports by customer, technician or status. Export to PDF, Excel or CSV.</p></div>
+<div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div><h3>Audit trail</h3><p>Every change is recorded with the user, date and time.</p></div>
+<div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h18v10H3z"/><path d="M8 21h8M12 17v4"/></svg></div><h3>Network version</h3><p>Share one database between several PCs on your office network.</p></div>
+<div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h2M14 12h2M8 16h2M14 16h2"/></svg></div><h3>Reference standards</h3><p>Track your own standards, their certificates and due dates.</p></div>
+<div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>Backup & restore</h3><p>Built-in backups so your records are never lost.</p></div>
+<div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><path d="M14 14h3v3M21 14v7h-4M14 21v-2"/></svg></div><h3>English & Arabic interface</h3><p>English by default, with an Arabic interface for users who prefer it.</p></div>
+
+ </div>
 </div></section>
 
-<section class="alt"><div class="w">
-<h2>Four steps from install to certificate</h2>
-<p class="sub">No server to set up and no internet needed for daily use.</p>
-<div class="steps" id="steps"></div>
+<section class="dark" id="demo"><div class="w center">
+ <span class="kick">Full demo</span><h2 style="color:#fff">Watch the whole workflow in under 4 minutes</h2>
+ <p class="lead">The complete program in one video, with fictitious demo data.</p>
+ <div class="mon" style="max-width:980px;margin:36px auto 0"><div class="scr"><div class="bar"><i></i><i></i><i></i></div>
+ <video controls preload="none" playsinline poster="video/poster.jpg" width="1280" height="720"><source src="video/demo.mp4" type="video/mp4"></video></div><div class="neck"></div><div class="foot"></div></div>
 </div></section>
 
-<section id="pricing"><div class="w">
-<h2>Simple pricing, per computer</h2>
-<p class="sub">Prices in Egyptian pounds and UAE dirhams, before tax. Every plan starts with a free 30-day trial.</p>
-<div class="prices">
-<div class="p">
-<h3>Annual licence</h3>
-<p class="t">One PC, renewed every year</p>
-<div class="amt">7,500 <small>EGP / year</small></div>
-<div class="amt2">1,500 <small>AED / year</small></div>
-<ul><li>All features and updates</li><li>Email support</li><li>English and Arabic</li></ul>
-<a class="btn o" href="#trial">Start free trial</a>
-</div>
-<div class="p hi">
-<h3>Perpetual licence</h3>
-<p class="t">One PC, yours to keep</p>
-<div class="amt">22,500 <small>EGP once</small></div>
-<div class="amt2">4,500 <small>AED once</small></div>
-<ul><li>All features</li><li>One year of support and updates included</li><li>English and Arabic</li></ul>
-<a class="btn" href="#trial">Start free trial</a>
-</div>
-<div class="p">
-<h3>Network seat</h3>
-<p class="t">Extra PC sharing the same database</p>
-<div class="amt">+50% <small>per extra PC</small></div>
-<div class="amt2" style="font-size:16px">3,750 EGP / 750 AED a year, or 11,250 EGP / 2,250 AED perpetual</div>
-<ul><li>Whole team works on one database</li><li>Added to an annual or perpetual licence</li></ul>
-<a class="btn o" href="#trial">Ask about network</a>
-</div>
-</div>
-<p class="note">R.B.R Calibration Pro is a software tool that helps laboratories keep the records ISO/IEC 17025 asks for. Accreditation itself is granted to laboratories by their accreditation body, not to software.</p>
+<section class="alt" id="compare"><div class="w">
+ <div class="center"><span class="kick">Why switch</span><h2>Excel sheets vs R.B.R Calibration Pro</h2></div>
+ <table class="cmp"><thead><tr><th>Task</th><th>Excel sheets</th><th>R.B.R Calibration Pro</th></tr></thead><tbody>
+  <tr><td><b>Create a certificate</b></td><td><span class="n">✕</span> Copy readings into a Word or Excel template by hand</td><td><span class="y">✓</span> Generated from the readings in seconds</td></tr><tr><td><b>Uncertainty</b></td><td><span class="n">✕</span> Separate sheet, formulas easy to break</td><td><span class="y">✓</span> Calculated automatically and printed</td></tr><tr><td><b>Pass / fail decision</b></td><td><span class="n">✕</span> Checked by eye</td><td><span class="y">✓</span> Applied to every point against your limit</td></tr><tr><td><b>Due dates</b></td><td><span class="n">✕</span> Filter the sheet and hope nobody forgot</td><td><span class="y">✓</span> Due and overdue lists, plus email reminders</td></tr><tr><td><b>Who changed what</b></td><td><span class="n">✕</span> No record</td><td><span class="y">✓</span> Full audit trail per user</td></tr><tr><td><b>Who can sign</b></td><td><span class="n">✕</span> Anyone with the file</td><td><span class="y">✓</span> Named signatories, each with their own password</td></tr><tr><td><b>Instrument history</b></td><td><span class="n">✕</span> Spread across many files</td><td><span class="y">✓</span> Every run, certificate and trend in one card</td></tr><tr><td><b>Stickers</b></td><td><span class="n">✕</span> Typed one by one</td><td><span class="y">✓</span> Full A4 sheet with QR codes in one click</td></tr><tr><td><b>Approval</b></td><td><span class="n">✕</span> Printed papers and emails back and forth</td><td><span class="y">✓</span> Technician, reviewer and approver steps inside the program</td></tr>
+ </tbody></table>
 </div></section>
 
-<section class="cta" id="trial"><div class="w two">
-<div>
-<h2>Try it free for 30 days</h2>
-<p>Download the program and use it free for 30 days, all features, no licence needed. Windows 10 or 11 (64-bit), about 33 MB.</p>
-<div class="row" style="margin:18px 0 12px"><a class="btn" href="https://github.com/rbr-calibration-pro/rbr-calibration-pro.github.io/releases/latest/download/RBR-Calibration-Pro-Trial.exe" download>Download free trial (v1.7.5)</a></div>
-<p style="font-size:.92em;opacity:.85">If Windows shows &ldquo;Windows protected your PC&rdquo;, click <b>More info</b>, then <b>Run anyway</b>. This appears because the program is new to Windows. To buy a licence, or if you need help, email us the computer code shown in the program.</p>
-</div>
-<div>
-<p style="margin:0 0 6px">Email us at</p>
-<p class="mail" style="margin:0 0 18px">info@rbrcalibrationpro.com</p>
-<div class="row">
-<a class="btn" href="mailto:info@rbrcalibrationpro.com?subject=Free%20trial%20request%20-%20R.B.R%20Calibration%20Pro">Write email</a>
-<button class="btn o" id="copy" type="button">Copy address</button>
-</div>
-<p id="msg" aria-live="polite"></p>
-</div>
+<section id="pricing"><div class="w center">
+ <span class="kick">Pricing</span><h2>Simple pricing, per PC</h2>
+ <p class="lead">Prices before tax. Try everything free for 30 days first.</p>
+ <div class="cur"><button class="on" data-c="EGP">EGP</button><button data-c="AED">AED</button></div>
+ <div class="price" style="text-align:left">
+  <div class="plan"><h3>Free trial</h3><div class="amt">0 <small>for 30 days</small></div><div class="alt2">Full program, try it on your own data</div>
+   <ul><li>All instrument families</li><li>All certificate designs</li><li>Trial certificates carry a trial mark</li></ul><a class="btn o" href="#download">Download trial</a></div>
+  <div class="plan hot"><h3>Annual licence</h3><div class="amt"><span data-p="7500|1500">7,500</span> <small class="cc">EGP</small></div><div class="alt2">per PC, per year</div>
+   <ul><li>Everything in the program</li><li>Updates and support during the year</li><li>Renew yearly</li></ul><a class="btn p" href="mailto:info@rbrcalibrationpro.com?subject=Annual%20licence">Get annual licence</a></div>
+  <div class="plan"><h3>Perpetual licence</h3><div class="amt"><span data-p="22500|4500">22,500</span> <small class="cc">EGP</small></div><div class="alt2">per PC, one-time payment</div>
+   <ul><li>Yours to keep</li><li>One year of support included</li><li>Best value for the long run</li></ul><a class="btn o" href="mailto:info@rbrcalibrationpro.com?subject=Perpetual%20licence">Get perpetual licence</a></div>
+ </div>
 </div></section>
 
-<div id="lb" role="dialog" aria-modal="true" aria-label="Certificate viewer"><div class="bar"><b id="lbt"></b><button id="lbp" aria-label="Previous certificate">‹</button><button id="lbn" aria-label="Next certificate">›</button><button id="lbx" aria-label="Close">Close</button></div><div class="pg" id="lbg"></div></div>
+<section class="dark" id="network"><div class="w">
+ <div class="center">
+   <span class="kick">Network version</span><h2 style="color:#fff">Several PCs, one shared database</h2>
+   <p class="lead">One computer acts as the main computer and the others connect to it on your office network. Each extra PC costs 50% of one licence. Work out your price below.</p>
+ </div>
+ <div class="calc">
+  <div class="in">
+   <label>Licence type</label><div class="seg" id="ct"><button class="on" data-t="a">Annual</button><button data-t="p">Perpetual</button></div>
+   <label>Currency</label><div class="seg" id="cc"><button class="on" data-c="EGP">EGP</button><button data-c="AED">AED</button></div>
+   <label>Number of PCs</label><div class="qty"><button id="qm" aria-label="Fewer">−</button><output id="qn">3</output><button id="qp" aria-label="More">+</button></div>
+  </div>
+  <div class="out">
+   <div class="row"><span>Main PC</span><span id="r1"></span></div>
+   <div class="row"><span id="r2l"></span><span id="r2"></span></div>
+   <div class="tot"><span id="tot"></span><small id="tots"></small></div>
+   <a class="btn p" style="margin-top:22px;justify-content:center" id="cq" href="mailto:info@rbrcalibrationpro.com">Ask for this quote</a>
+  </div>
+ </div>
+</div></section>
+
+<section class="alt" id="faq"><div class="w">
+ <div class="center"><span class="kick">FAQ</span><h2>Questions labs ask us</h2></div>
+ <div class="faq">
+  <details><summary>Is R.B.R Calibration Pro accredited?</summary><p>No software is accredited by itself. Accreditation bodies such as EGAC accredit laboratories, not programs. R.B.R Calibration Pro helps your laboratory keep complete, traceable records and issue consistent certificates; your accreditation stays your own.</p></details><details><summary>Does it need an internet connection?</summary><p>No. The program and your data run on your own Windows PC. Internet is only needed if you choose to send email reminders.</p></details><details><summary>Which instruments does it support?</summary><p>Pressure gauges, digital gauges, pressure transmitters and switches, temperature transmitters and thermometers, dead weight testers, safety, control, shutdown and motor operated valves, multimeters, balances and calipers.</p></details><details><summary>Can it calculate measurement uncertainty?</summary><p>Yes. When the option is on, the program builds the uncertainty budget from the reference standard data, the resolution and the repeatability of the readings, and prints the expanded uncertainty (k = 2) on the certificate.</p></details><details><summary>Can several PCs share the same data?</summary><p>Yes, with the network version. One PC is the main computer and the others connect to it on your office network. Each extra PC costs 50% of one licence.</p></details><details><summary>Can I bring my existing instrument list from Excel?</summary><p>Yes. The program creates an Excel template for you; fill it or paste your list into it and import it in one step.</p></details><details><summary>Is the interface in English?</summary><p>Yes, English is the default. An Arabic interface is also available for users who prefer it.</p></details><details><summary>What happens after the 30-day trial?</summary><p>You can buy an annual or perpetual licence. Send us the device code shown in the program and we send you the licence for that PC.</p></details><details><summary>How do I pay?</summary><p>By bank transfer. In Egypt, InstaPay is also accepted. Write to info@rbrcalibrationpro.com and we will send the details.</p></details><details><summary>Who owns the data?</summary><p>You do. Your records are stored on your own computer, and the program includes backup and restore.</p></details>
+ </div>
+</div></section>
+
+<section id="download"><div class="w">
+ <div class="dl">
+  <div>
+   <span class="kick">Free 30-day trial</span>
+   <h2 style="color:#fff">Try it on your own instruments today</h2>
+   <p>Download, install and start in minutes. No credit card, no sign-up form.</p>
+   <a class="btn p" href="https://github.com/rbr-calibration-pro/rbr-calibration-pro.github.io/releases/latest/download/RBR-Calibration-Pro-Trial.exe">⬇ Download for Windows (≈ 33 MB)</a>
+   <p style="margin-top:16px;font-size:14px">Windows 10 or 11 · Interface in English, with Arabic available</p>
+  </div>
+  <div class="smart"><b>If Windows shows “Windows protected your PC”</b>
+   <ol><li>Click <b>More info</b></li><li>Click <b>Run anyway</b></li></ol>
+   <p style="margin:10px 0 0">This message appears for new software that is not yet widely downloaded. The installer is the official file published on this site.</p></div>
+ </div>
+</div></section>
+
+<section class="alt" id="contact"><div class="w">
+ <div class="center"><span class="kick">Suggestions &amp; questions</span><h2>Tell us what your lab needs</h2>
+ <p class="lead">Ask for a price, a feature or a demo video. The form opens your email app with the message ready to send to info@rbrcalibrationpro.com.</p></div>
+ <form class="form" id="sf">
+  <div><label for="fn">Your name</label><input id="fn" required></div>
+  <div><label for="fc">Company</label><input id="fc"></div>
+  <div><label for="ft">Topic</label><select id="ft"><option>Feature suggestion</option><option>Price / quote</option><option>Demo video</option><option>Technical question</option><option>Other</option></select></div>
+  <div><label for="fk">Country</label><input id="fk"></div>
+  <div class="full"><label for="fm">Message</label><textarea id="fm" required></textarea></div>
+  <div class="full"><button class="btn p" type="submit">Open email to send</button> <span class="cap" style="margin-left:10px">or write to <a href="mailto:info@rbrcalibrationpro.com">info@rbrcalibrationpro.com</a></span></div>
+ </form>
+</div></section>
 
 <footer><div class="w">
-<span>R.B.R Calibration Pro · Kom Hamada, Beheira, Egypt</span>
-<span>Windows software · English and Arabic support</span>
+ <div>
+  <div><a class="brand" href="#top" style="display:flex"><img src="media/logo_s.png" alt=""><span>R.B.R Calibration Pro<small>CALIBRATION MANAGEMENT SOFTWARE</small></span></a>
+   <p style="margin-top:14px">Windows software for calibration laboratories and maintenance departments. R.B.R is a software company; it is not a calibration laboratory.</p></div>
+  <div><h4>Product</h4><a href="#how">How it works</a><a href="#features">Instrument families</a><a href="#certificates">Certificates</a><a href="#pricing">Pricing</a><a href="#download">Free trial</a></div>
+  <div><h4>Contact</h4><a href="mailto:info@rbrcalibrationpro.com">info@rbrcalibrationpro.com</a><a href="https://rbrcalibrationpro.com">www.rbrcalibrationpro.com</a><span style="display:block;margin-top:6px">Kom Hamada, Beheira, Egypt</span></div>
+ </div>
+ <div class="legal"><span>© <span id="yr">2026</span> R.B.R Calibration Pro. All rights reserved.</span><span>Screens and certificates on this site use fictitious demo data.</span></div>
 </div></footer>
 
+<div id="lb" role="dialog" aria-modal="true"><div class="top"><div><b id="lbt"></b><span id="lbs"></span></div><button class="x" id="lbx" aria-label="Close">×</button></div>
+ <div class="body" id="lbb"><img id="lbi" alt=""></div>
+ <button class="nav prev" id="lbp" aria-label="Previous">‹</button><button class="nav next" id="lbn" aria-label="Next">›</button></div>
+
 <script>
-{
-const F=[
-["Bilingual certificates","Issue certificates in English or Arabic with your letterhead, logo, signatures and a QR verification code."],
-["Automatic calculations","Errors, dead weight tester corrections, uncertainty budgets and TUR are calculated for you, with pass or fail against your limits."],
-["ISO/IEC 17025 records","Reference standards, traceability, technicians, review and approval steps kept for every calibration."],
-["QR stickers","Print instrument stickers with QR code and due date, in English or Arabic, in several sizes."],
-["Excel import","Bring in your whole instrument list from a ready Excel template, with existing items skipped automatically."],
-["Many instrument families","Dead weight testers, gauges, transmitters, switches, safety, shutdown and control valves, thermometers, multimeters, calipers and balances."],
-["Due date reminders","See what is due or overdue at a glance and send email reminders to customers before the due date."],
-["Trends and attachments","Follow each instrument's drift over time and attach photos, reports and documents to its record."],
-["Network version","Several PCs in the lab share one database, so the whole team sees the same records."]
-];
-document.getElementById('fgrid').innerHTML=F.map(([h,p])=>`<div class="f"><i></i><h3>${h}</h3><p>${p}</p></div>`).join('');
-const C=[
-['dwt','Dead weight tester','Pressure',2,'Increasing and decreasing pressure, masses, effective area, air density, gravity, head correction, uncertainty budget'],
-['pg','Bourdon pressure gauge','Pressure',1,'Increasing and decreasing readings against a dead weight tester, hysteresis, linearity'],
-['pg2','Pressure gauge, adjusted','Pressure',2,'As found failed, adjusted, as left passed, up and down readings'],
-['dpg','Digital pressure gauge','Pressure',1,'Increasing and decreasing readings, error and pass or fail per point'],
-['pt','Pressure transmitter','Transmitters',2,'4 to 20 mA, increasing and decreasing, hysteresis, error curve'],
-['tt','Temperature transmitter','Transmitters',2,'Output signal, error and calibration curves'],
-['psv','Pressure safety valve','Valves',1,'Set pressure, reseat, blowdown, seat leakage, test curve'],
-['sdv','Emergency shutdown valve','Valves',1,'Stroking time, function test, seat leakage'],
-['cv','Control valve','Valves',1,'5 point calibration, hysteresis, valve position chart'],
-['th','Digital thermometer','Temperature',1,'Readings against a reference thermometer'],
-['dmm','Digital multimeter','Electrical and dimensional',1,'DC V, AC V, resistance, datasheet accuracy, TUR'],
-['calp','Vernier caliper','Electrical and dimensional',1,'External and internal readings, extra checks'],
-['bal','Electronic balance','Mass',1,'Repeatability, eccentricity, errors of indication (OIML R 76)'],
-['dwt_ar','Dead weight tester, Arabic','Arabic',2,'Same calibration printed in Arabic'],
-['pt_ar','Pressure transmitter, Arabic','Arabic',2,'Same calibration printed in Arabic'],
-['psv_ar','Safety valve, Arabic','Arabic',1,'Same calibration printed in Arabic']];
-const G=['All',...new Set(C.map(c=>c[2]))];
-const tb=document.getElementById('tabs'),gal=document.getElementById('gal');
-tb.innerHTML=G.map((g,i)=>`<button type="button" data-g="${g}" aria-pressed="${i==0}">${g}</button>`).join('');
-const draw=g=>{gal.innerHTML=C.filter(c=>g=='All'||c[2]==g).map(c=>`<button type="button" class="c" data-open="${c[0]}"><img src="img/${c[0]}_1.jpg" alt="Full ${c[1]} calibration certificate, page 1" loading="lazy" width="1100" height="1556"><b>${c[1]}</b><span>${c[4]}${c[3]>1?' · '+c[3]+' pages':''}</span></button>`).join('')};
-draw('All');
-tb.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;tb.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x==b));draw(b.dataset.g)});
-const lb=document.getElementById('lb'),lbg=document.getElementById('lbg'),lbt=document.getElementById('lbt');let cur=0;
-const show=i=>{cur=(i+C.length)%C.length;const c=C[cur];lbt.textContent=c[1];lbg.innerHTML=Array.from({length:c[3]},(_,k)=>`<img src="img/${c[0]}_${k+1}.jpg" alt="${c[1]} certificate, page ${k+1}" width="1100" height="1556">`).join('');lbg.scrollTop=0;lb.classList.add('on');document.getElementById('lbx').focus()};
-document.addEventListener('click',e=>{const b=e.target.closest('[data-open]');if(b)show(C.findIndex(c=>c[0]==b.dataset.open))});
-document.getElementById('lbx').onclick=()=>lb.classList.remove('on');
-document.getElementById('lbp').onclick=()=>show(cur-1);document.getElementById('lbn').onclick=()=>show(cur+1);
-addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key=='Escape')lb.classList.remove('on');if(e.key=='ArrowRight')show(cur+1);if(e.key=='ArrowLeft')show(cur-1)});
-const S=[["Install","Run the setup on your Windows PC."],["Import","Load your instruments from Excel or add them one by one."],["Calibrate","Enter readings; results and uncertainty are calculated."],["Issue","Print the certificate and sticker, and track the next due date."]];
-document.getElementById('steps').innerHTML=S.map(([h,p])=>`<div class="st"><h3>${h}</h3><p>${p}</p></div>`).join('');
-const m=document.getElementById('msg');
-document.getElementById('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText('info@rbrcalibrationpro.com');m.textContent='Address copied.'}catch(e){m.textContent='Copy not available here, please select the address above.'}});
-}
+var CERTS=[{"n": "SDP-PG-26-0002", "l": "Bourdon tube pressure gauge", "f": "pressure", "p": ["media/certs/SDP-PG-26-0002_p1.jpg"], "t": "media/certs/t/SDP-PG-26-0002.jpg"}, {"n": "GVF-PG-26-0001", "l": "Pressure gauge, as found / as left", "f": "pressure", "p": ["media/certs/GVF-PG-26-0001_p1.jpg", "media/certs/GVF-PG-26-0001_p2.jpg"], "t": "media/certs/t/GVF-PG-26-0001.jpg"}, {"n": "SDP-DPGA-26-0001", "l": "Digital pressure gauge", "f": "pressure", "p": ["media/certs/SDP-DPGA-26-0001_p1.jpg"], "t": "media/certs/t/SDP-DPGA-26-0001.jpg"}, {"n": "GVF-DPGA-26-0002", "l": "Digital pressure gauge", "f": "pressure", "p": ["media/certs/GVF-DPGA-26-0002_p1.jpg"], "t": "media/certs/t/GVF-DPGA-26-0002.jpg"}, {"n": "SDP-PT-26-0003", "l": "Pressure transmitter 4\u201320 mA", "f": "pressure", "p": ["media/certs/SDP-PT-26-0003_p1.jpg", "media/certs/SDP-PT-26-0003_p2.jpg"], "t": "media/certs/t/SDP-PT-26-0003.jpg"}, {"n": "GVF-PT-26-0003", "l": "Pressure transmitter 4\u201320 mA", "f": "pressure", "p": ["media/certs/GVF-PT-26-0003_p1.jpg", "media/certs/GVF-PT-26-0003_p2.jpg"], "t": "media/certs/t/GVF-PT-26-0003.jpg"}, {"n": "BHP-TT-26-0001", "l": "Temperature transmitter", "f": "temperature", "p": ["media/certs/BHP-TT-26-0001_p1.jpg", "media/certs/BHP-TT-26-0001_p2.jpg"], "t": "media/certs/t/BHP-TT-26-0001.jpg"}, {"n": "BHP-DTHM-26-0002", "l": "Digital thermometer", "f": "temperature", "p": ["media/certs/BHP-DTHM-26-0002_p1.jpg"], "t": "media/certs/t/BHP-DTHM-26-0002.jpg"}, {"n": "SDP-DWT-26-0008", "l": "Dead weight tester", "f": "dwt", "p": ["media/certs/SDP-DWT-26-0008_p1.jpg", "media/certs/SDP-DWT-26-0008_p2.jpg"], "t": "media/certs/t/SDP-DWT-26-0008.jpg"}, {"n": "SDP-PSV-26-0004", "l": "Pressure safety valve", "f": "valves", "p": ["media/certs/SDP-PSV-26-0004_p1.jpg"], "t": "media/certs/t/SDP-PSV-26-0004.jpg"}, {"n": "GVF-PSV-26-0004", "l": "Pressure safety valve", "f": "valves", "p": ["media/certs/GVF-PSV-26-0004_p1.jpg"], "t": "media/certs/t/GVF-PSV-26-0004.jpg"}, {"n": "GVF-CV-26-0005", "l": "Control valve (pneumatic)", "f": "valves", "p": ["media/certs/GVF-CV-26-0005_p1.jpg"], "t": "media/certs/t/GVF-CV-26-0005.jpg"}, {"n": "SDP-SDV-26-0005", "l": "Shutdown valve (pneumatic)", "f": "valves", "p": ["media/certs/SDP-SDV-26-0005_p1.jpg"], "t": "media/certs/t/SDP-SDV-26-0005.jpg"}, {"n": "SDP-ESDV-26-0009", "l": "Emergency shutdown valve (hydraulic)", "f": "valves", "p": ["media/certs/SDP-ESDV-26-0009_p1.jpg"], "t": "media/certs/t/SDP-ESDV-26-0009.jpg"}, {"n": "BHP-MOV-26-0004", "l": "Motor operated valve (electric)", "f": "valves", "p": ["media/certs/BHP-MOV-26-0004_p1.jpg"], "t": "media/certs/t/BHP-MOV-26-0004.jpg"}, {"n": "GVF-BAL-26-0007", "l": "Electronic balance", "f": "other", "p": ["media/certs/GVF-BAL-26-0007_p1.jpg"], "t": "media/certs/t/GVF-BAL-26-0007.jpg"}, {"n": "BHP-DMM-26-0003", "l": "Digital multimeter", "f": "other", "p": ["media/certs/BHP-DMM-26-0003_p1.jpg"], "t": "media/certs/t/BHP-DMM-26-0003.jpg"}, {"n": "GVF-CALP-26-0006", "l": "Caliper", "f": "other", "p": ["media/certs/GVF-CALP-26-0006_p1.jpg"], "t": "media/certs/t/GVF-CALP-26-0006.jpg"}];
+var VALVES=[{"img": "media/screens/psv.jpg", "bar": "Safety valve test", "h": "Pressure safety valves (PSV)", "pts": ["Set pressure, reseat pressure and seat tightness", "As found and as left openings", "ASME / API 527 test standards and API 526 orifice data", "Valve data from the datasheet: size, rating, spring, materials"]}, {"img": "media/screens/cv.jpg", "bar": "Control valve test", "h": "Control valves, pneumatic (CV)", "pts": ["5-point calibration with upscale and downscale travel", "Hysteresis, deadband and travel error", "Positioner, actuator and fail position data", "Seat leakage class (ANSI/FCI 70-2)"]}, {"img": "media/screens/sdv.jpg", "bar": "Shutdown valve test", "h": "Shutdown valves (SDV), pneumatic", "pts": ["Opening and closing stroke times against targets", "Partial stroke test", "Solenoid, limit switch and actuator data", "Seat leakage check"]}, {"img": "media/screens/esdv.jpg", "bar": "Emergency shutdown valve test", "h": "Emergency shutdown valves (ESDV), hydraulic", "pts": ["Hydraulic actuator, single or double acting", "Full stroke and emergency closing times", "Partial stroke test", "Seat leakage check"]}, {"img": "media/screens/mov.jpg", "bar": "Motor operated valve test", "h": "Motor operated valves (MOV), electric", "pts": ["Opening and closing times", "Starting and running current", "Limit and torque switch settings", "Motor insulation resistance and seat leakage"]}];
+(function(){
+var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+$('#mt').addEventListener('click',function(){$('#nav').classList.toggle('open')});
+$$('#nav a').forEach(function(a){a.addEventListener('click',function(){$('#nav').classList.remove('open')})});
+document.getElementById('yr').textContent=new Date().getFullYear();
+// autoplay clips when visible
+var io=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;if(e.isIntersecting&&v.offsetParent){var p=v.play();if(p&&p.catch)p.catch(function(){})}else v.pause()})},{threshold:.35});
+$$('video[data-auto]').forEach(function(v){io.observe(v)});
+var ro=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');ro.unobserve(e.target)}})},{threshold:.12});
+$$('.reveal').forEach(function(x){ro.observe(x)});
+// step tabs
+$$('.tab').forEach(function(t){t.addEventListener('click',function(){
+ $$('.tab').forEach(function(x){x.classList.toggle('on',x===t)});
+ $$('.panel').forEach(function(p,i){var on=i==t.dataset.p;p.classList.toggle('on',on);var v=$('video',p);if(v){if(on){v.currentTime=0;var r=v.play();if(r&&r.catch)r.catch(function(){})}else v.pause()}});
+})});
+// valves
+function showV(i){var d=VALVES[i];$$('.v').forEach(function(x){x.classList.toggle('on',x.dataset.v==i)});
+ $('#vi').src=d.img;$('#vt').textContent=d.bar;$('#vh').textContent=d.h;var ul=$('#vl');ul.textContent='';
+ d.pts.forEach(function(s){var li=document.createElement('li');li.textContent=s;ul.appendChild(li)});}
+$$('.v').forEach(function(x){x.addEventListener('click',function(){showV(+x.dataset.v)})});showV(0);
+// gallery
+var gal=$('#gal'),list=[],cur=0,pg=0;
+CERTS.forEach(function(c,i){var b=document.createElement('button');b.className='cert';b.dataset.f=c.f;
+ var im=document.createElement('img');im.src=c.t;im.loading='lazy';im.alt=c.l+' certificate';im.width=560;im.height=792;
+ var d=document.createElement('div'),bb=document.createElement('b'),s=document.createElement('span');bb.textContent=c.l;s.textContent=c.n+' · '+c.p.length+(c.p.length>1?' pages':' page');
+ d.appendChild(bb);d.appendChild(s);b.appendChild(im);b.appendChild(d);b.addEventListener('click',function(){openCert(i,0)});gal.appendChild(b)});
+$$('.filters button').forEach(function(b){b.addEventListener('click',function(){$$('.filters button').forEach(function(x){x.classList.toggle('on',x===b)});
+ $$('.cert').forEach(function(c){c.style.display=(b.dataset.f=='all'||c.dataset.f==b.dataset.f)?'':'none'})})});
+var lb=$('#lb'),lbi=$('#lbi'),mode='c',imgs=[];
+function render(){if(mode=='c'){var c=CERTS[cur];lbi.src=c.p[pg];$('#lbt').textContent=c.l;$('#lbs').textContent=c.n+' · page '+(pg+1)+' of '+c.p.length;}
+ else{lbi.src=imgs[cur].src;$('#lbt').textContent=imgs[cur].alt;$('#lbs').textContent='';}
+ lbi.className='fit';$('#lbb').scrollTop=0;}
+function openCert(i,p){mode='c';cur=i;pg=p;render();lb.classList.add('on');document.body.style.overflow='hidden'}
+function step(d){if(mode=='c'){var c=CERTS[cur];pg+=d;if(pg>=c.p.length){cur=(cur+1)%CERTS.length;pg=0}else if(pg<0){cur=(cur-1+CERTS.length)%CERTS.length;pg=CERTS[cur].p.length-1}}
+ else cur=(cur+d+imgs.length)%imgs.length;render()}
+function close(){lb.classList.remove('on');document.body.style.overflow=''}
+lbi.addEventListener('click',function(){lbi.className=lbi.className?'':'fit'});
+$('#lbx').addEventListener('click',close);$('#lbp').addEventListener('click',function(){step(-1)});$('#lbn').addEventListener('click',function(){step(1)});
+lb.addEventListener('click',function(e){if(e.target===lb||e.target.id=='lbb')close()});
+document.addEventListener('keydown',function(e){if(!lb.classList.contains('on'))return;if(e.key=='Escape')close();if(e.key=='ArrowRight')step(1);if(e.key=='ArrowLeft')step(-1)});
+imgs=$$('img[data-zoom]');imgs.forEach(function(im,i){im.style.cursor='zoom-in';im.addEventListener('click',function(){mode='s';cur=i;render();lb.classList.add('on');document.body.style.overflow='hidden'})});
+// currency for pricing
+var P={EGP:{a:7500,p:22500},AED:{a:1500,p:4500}};
+function fmt(n){return n.toLocaleString('en-US')}
+$$('.cur button').forEach(function(b){b.addEventListener('click',function(){$$('.cur button').forEach(function(x){x.classList.toggle('on',x===b)});
+ var k=b.dataset.c=='EGP'?0:1;$$('[data-p]').forEach(function(s){if(s.tagName=='SPAN')s.textContent=fmt(+s.dataset.p.split('|')[k])});$$('.cc').forEach(function(s){s.textContent=b.dataset.c})})});
+// calculator
+var ct='a',cc='EGP',n=3;
+function calc(){var base=P[cc][ct],extra=base/2,tot=base+(n-1)*extra;
+ $('#qn').textContent=n;$('#r1').textContent=fmt(base)+' '+cc;$('#r2l').textContent=(n-1)+' extra PC'+(n-1==1?'':'s')+' × '+fmt(extra);
+ $('#r2').textContent=fmt((n-1)*extra)+' '+cc;$('#tot').textContent=fmt(tot)+' '+cc;$('#tots').textContent=(ct=='a'?'per year, ':'one-time, ')+'before tax';
+ $('#cq').href='mailto:info@rbrcalibrationpro.com?subject='+encodeURIComponent('Network quote: '+n+' PCs, '+(ct=='a'?'annual':'perpetual'))+'&body='+encodeURIComponent('Hello,\n\nPlease send us a quote for the network version: '+n+' PCs, '+(ct=='a'?'annual':'perpetual')+' licence ('+fmt(tot)+' '+cc+' before tax).\n\nCompany:\nCountry:\n')}
+$$('#ct button').forEach(function(b){b.addEventListener('click',function(){$$('#ct button').forEach(function(x){x.classList.toggle('on',x===b)});ct=b.dataset.t;calc()})});
+$$('#cc button').forEach(function(b){b.addEventListener('click',function(){$$('#cc button').forEach(function(x){x.classList.toggle('on',x===b)});cc=b.dataset.c;calc()})});
+$('#qm').addEventListener('click',function(){if(n>1){n--;calc()}});$('#qp').addEventListener('click',function(){if(n<50){n++;calc()}});calc();
+// suggestions form
+$('#sf').addEventListener('submit',function(e){e.preventDefault();var t=$('#ft').value;
+ var body='Name: '+$('#fn').value+'\nCompany: '+$('#fc').value+'\nCountry: '+$('#fk').value+'\n\n'+$('#fm').value;
+ location.href='mailto:info@rbrcalibrationpro.com?subject='+encodeURIComponent('[Website] '+t)+'&body='+encodeURIComponent(body)});
+})();
 </script>
 </body>
 </html>
